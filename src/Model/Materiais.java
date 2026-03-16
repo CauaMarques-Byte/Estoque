@@ -2,13 +2,12 @@ package Model;
 
 public class Materiais {
 
-    private Integer id;
+    private int id;
     private String nome;
     private Integer quantidade;
     private String setor;
 
-    public Materiais(Integer id, String nome, Integer quantidade, String setor) {
-        this.id = id;
+    public Materiais(String nome, Integer quantidade, String setor) {
         this.nome = nome;
         this.quantidade = quantidade;
         this.setor = setor;
